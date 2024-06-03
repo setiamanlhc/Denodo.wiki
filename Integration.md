@@ -27,3 +27,8 @@ Set to NTLM
 **Credential**
 Set your connection credential in Login / Password / Domain.
 Your credential should be your service account which granted right to read the respective Site and Folder.
+
+## Integrate a single File
+
+To create a view to read single file, you simply 
+For Single File: Do we need to create one unique DS and Unique View ?
