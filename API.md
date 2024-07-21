@@ -18,4 +18,4 @@ HTTP Digest
 The credentials are passed as encrypted hash
 
 HTTP Basic with VDP
-The credential using VDP User name and password
+The credential using VDP User name and password. The credential are passed as plaintext.
