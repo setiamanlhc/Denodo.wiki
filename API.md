@@ -16,3 +16,6 @@ The credentials are passed as plaintext
 
 HTTP Digest
 The credentials are passed as encrypted hash
+
+HTTP Basic with VDP
+The credential using VDP User name and password
