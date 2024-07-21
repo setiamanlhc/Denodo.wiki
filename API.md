@@ -11,6 +11,8 @@ RWS when turned on you can query entire VDP data through URL. On other hand Web 
 
 # Data Service Authentication
 
+https://community.denodo.com/docs/html/browse/latest/vdp/administration/publication_of_web_services/web_services_authentication/web_services_authentication
+
 HTTP Basic
 The credentials are passed as plaintext
 
