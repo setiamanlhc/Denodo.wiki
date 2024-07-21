@@ -9,3 +9,10 @@ https://community.denodo.com/docs/html/browse/latest/vdp/administration/publicat
 REstfull Web Service Vs Web Service
 RWS when turned on you can query entire VDP data through URL. On other hand Web Serivce allow you to publish certain view manually and selectively.
 
+# Data Service Authentication
+
+HTTP Basic
+The credentials are passed as plaintext
+
+HTTP Digest
+The credentials are passed as encrypted hash
